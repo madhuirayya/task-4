@@ -1,2 +1,30 @@
-body { font-family: Arial; }
-li.done { text-decoration: line-through; }
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+}
+
+.input-row {
+  margin-bottom: 10px;
+}
+
+#taskInput {
+  padding: 5px;
+  width: 250px;
+}
+
+#addTaskButton {
+  padding: 5px 10px;
+}
+
+li {
+  margin: 4px 0;
+}
+
+li.done {
+  text-decoration: line-through;
+  color: gray;
+}
+
+li button {
+  margin-left: 10px;
+}
